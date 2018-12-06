@@ -1,1 +1,1 @@
-**[[Technics-materials.electricity]].**
+**[[Technics-materials.electricity]].**() un test
