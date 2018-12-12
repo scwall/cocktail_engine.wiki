@@ -22,4 +22,7 @@
 <img src="https://imgur.com/F1YReMG.jpg" width="200" />
 <img src="https://imgur.com/Hn9p9Xx.jpg" width="200" />
 
+## Mount the all solenoidValves with the galvanized length 12cm 1/2 filleted, galvanized length 8cm 1/2 filleted, galvanized sleeves 1/2 and the reductions 3/4 male 1/2 female
+<img src="https://imgur.com/kGFYBS9.jpg" width="200" />
+<img src="https://imgur.com/Hn9p9Xx.jpg" width="200" />
 
