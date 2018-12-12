@@ -26,4 +26,7 @@
 <img src="https://imgur.com/kGFYBS9.jpg" width="200" />
 <img src="https://imgur.com/Hn9p9Xx.jpg" width="200" />
 
-## Add 
+## fix brass quick coupling in the structure and fix valve, coupling and silicone hose
+<img src="https://imgur.com/FPOfhIC.jpg" width="200" />
+<img src="https://imgur.com/Xlvw8Rr.jpg" width="200" />
+
