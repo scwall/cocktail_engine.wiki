@@ -1,5 +1,9 @@
 # How to assembly the project
-## assembly the galvanised pieces
-start by  monting crosses with the valves.
+## Assembly the galvanised pieces
+### 1. Start by  monting crosses with the valves
+<img src="https://i.imgur.com/vediTFV.jpg" width="200" />
 
-![monting cross and valve](https://i.imgur.com/vediTFV.jpg)
+### 2. Assembly the crosses and the valves
+<img src="https://i.imgur.com/B44X2Nx.jpg" width="200" />
+
+
