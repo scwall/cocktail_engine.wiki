@@ -2,5 +2,10 @@
 
 We will discovert, the create of the project, step by step. 
 The project was thought out with the little material available my home. I have tried of make the maximum of photos, for explain the project.
+summary:
+ * Technics
+    * Structure
+      * [Material](https://github.com/scwall/cocktail_engine/wiki/structure.materials)
+      * [Assembly](https://github.com/scwall/cocktail_engine/wiki/structure.assembly)
 
 
