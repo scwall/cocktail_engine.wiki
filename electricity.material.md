@@ -12,4 +12,5 @@
 * Proximity sensor Sharp 10-80 cm
 * Support Nema 17 (for stepper motor) right angle
 * 4 Channel Logic Converter - Bi-Directional - Compatible I2C
+* Step motor - 12V, 200 steps - Pro
 
