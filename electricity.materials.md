@@ -13,4 +13,10 @@
 * Support Nema 17 (for stepper motor) right angle
 * 4 Channel Logic Converter - Bi-Directional - Compatible I2C
 * Step motor - 12V, 200 steps - Pro
+* Transformer 220V 12V 8.5 AMP
+* Transformer 12V 5.5V 3 AMP
+* Connection strip 1,5-3mm
+* Heat Shrink Tubing
+* Colson rings 
+
 
