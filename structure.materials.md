@@ -1,4 +1,4 @@
-# Require material 
+# Require materials
 * 4 pieces galvanized elbow 3/4 female female
 * 4 pieces galvanized 
 * 4 pieces galvanized length 50cm 3/4 filleted
