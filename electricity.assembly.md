@@ -22,3 +22,5 @@
 
 ### Install and connect differents elements electronics with the breadboard plan
 <a href="https://imgur.com/oKYoCen.jpg"><img src="https://imgur.com/oKYoCen.jpg" width="200" />
+
+### Place the transformator 12v in the wood panel
