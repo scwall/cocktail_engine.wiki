@@ -5,4 +5,4 @@
       * [Assembly](https://github.com/scwall/cocktail_engine/wiki/structure.assembly)
     * electricity
       * [Material](https://github.com/scwall/cocktail_engine/wiki/electricity.materials)
-      * [Assembly](ttps://github.com/scwall/cocktail_engine/wiki/electricity.assembly)
+      * [Assembly](https://github.com/scwall/cocktail_engine/wiki/electricity.assembly)
