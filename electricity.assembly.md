@@ -19,3 +19,6 @@
 <img src="https://imgur.com/sKuskiQ.jpg" width="200" />
 <img src="https://imgur.com/uPqjAeO.jpg" width="200" />
 <img src="https://imgur.com/Ae2hkIk.jpg" width="200" />
+
+### Install and connect differents elements electronics with the breadboard plan
+<img src="https://imgur.com/oKYoCen.jpg" width="200" />
