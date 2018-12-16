@@ -1,7 +1,7 @@
 # How to assembly the project
 ## Electronic part assembly
 ### Wiring the structure
-<img src="https://imgur.com/DEK93T5.jpg" width="200" />
+<a href="https://imgur.com/DEK93T5.jpg"><img src="https://imgur.com/DEK93T5.jpg" width="200" /></a>
 <img src="https://imgur.com/CnApxeX.jpg" width="200" />
 <img src="https://imgur.com/ubtopH4.jpg" width="200" />
 <img src="https://imgur.com/jKR0R6M.jpg" width="200" />
