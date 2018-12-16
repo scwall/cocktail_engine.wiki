@@ -18,5 +18,6 @@
 * Connection strip 1,5-3mm
 * Heat Shrink Tubing
 * Colson rings 
+* Large breadboard
 
 
