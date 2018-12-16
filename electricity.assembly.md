@@ -12,3 +12,5 @@
 ### Glue the switch button and the sensor in the support ball screw
 <img src="https://imgur.com/xXjLsLW.jpg" width="200" />
 
+### Connect the Adafruit DC & Stepper Motor HAT
+<img src="https://imgur.com/2zKmZee.jpg" width="200" />
