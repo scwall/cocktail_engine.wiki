@@ -14,3 +14,8 @@
 
 ### Souding  the Adafruit DC & Stepper Motor HAT and connect to the raspberry pi
 <img src="https://imgur.com/2zKmZee.jpg" width="200" />
+
+### Place the touch screen in the SmartiPi box and hack into the back of the box to install the cards together
+<img src="https://imgur.com/sKuskiQ.jpg" width="200" />
+<img src="https://imgur.com/uPqjAeO.jpg" width="200" />
+<img src="https://imgur.com/Ae2hkIk.jpg" width="200" />
