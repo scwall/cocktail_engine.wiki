@@ -28,3 +28,7 @@
 
 ### Place the transformator 12v to 5v the wood panel and connect it to the other transformer
 <a href="https://imgur.com/E5EDPt0.jpg"><img src="https://imgur.com/E5EDPt0.jpg" width="200" />
+
+### Connect all elements together
+<a href="https://imgur.com/a/niNyqS6.jpg"><img src="https://imgur.com/a/niNyqS6.jpg" width="200" />
+
