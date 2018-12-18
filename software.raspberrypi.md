@@ -26,7 +26,7 @@ $ sudo apt-get install firefox chromium-browser
 ```
 $ sudo apt install supervisor
 ```
-* Install python 3 
+### Install python 3 
 ```
 $ sudo apt install python3.5
 
