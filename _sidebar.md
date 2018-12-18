@@ -7,4 +7,4 @@
       * [Material](https://github.com/scwall/cocktail_engine/wiki/electricity.materials)
       * [Assembly](https://github.com/scwall/cocktail_engine/wiki/electricity.assembly)
   * softwares
-      * [Raspberry pi](https://github.com/scwall/cocktail_engine/wiki/electricity.assembly)
+      * [Raspberry pi](https://github.com/scwall/cocktail_engine/wiki/software.raspberrypi)
