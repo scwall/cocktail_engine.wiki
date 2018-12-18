@@ -30,5 +30,5 @@
 <a href="https://imgur.com/E5EDPt0.jpg"><img src="https://imgur.com/E5EDPt0.jpg" width="200" />
 
 ### Connect all elements together
-<a href="https://imgur.com/a/niNyqS6.jpg"><img src="https://imgur.com/a/niNyqS6.jpg" width="200" />
+<a href="https://imgur.com/vYdyfPv.jpg"><img src="https://imgur.com/vYdyfPv.jpg" width="200" />
 
