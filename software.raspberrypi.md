@@ -130,7 +130,7 @@ pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/ng
 ```
 pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
 ```
-### Create pass for user ([4](#source))
+#### Create pass for user ([4](#source))
 ```
 pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
 ```
