@@ -82,7 +82,7 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
 ### Firefox configuration 
 add all modules in firefox to the folder firefox_addons
-### nginx configuration
+### nginx configuration [3](#source)
 #### Create file cocktailengine in 'sites-available'
 ```
 pi@raspberrypi:~ $ sudo touch /etc/nginx/sites-available/cocktailengine
@@ -130,3 +130,4 @@ pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/ng
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
 * [2. github : log2ram](https://github.com/azlux/log2ram)
+* [3. openclassrooms deploy an application with django](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
