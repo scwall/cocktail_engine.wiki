@@ -54,6 +54,10 @@ pi@raspberrypi:~ $ sudo apt install python3-virtualenv
 ```
 pi@raspberrypi:~ $ sudo apt install nginx
 ```
+### clone the repository 
+```
+pi@raspberrypi:~ $ git clone https://github.com/scwall/cocktail_engine.git
+```
 ## Configuration
 ### Openbox Configuration ([2](#source))
 ```
@@ -70,12 +74,15 @@ firefox
 ```
 ### .bash_profile Configuration 
 ```
-pi@raspberrypi:~ $ sudo nano /etc/xdg/openbox/autostart
+pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
 #### add line 
 ```
-[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor
+[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor`
 ```
+### Firefox configuration 
+add all modules in firefox to the folder firefox_addons
+
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
 * [2. github : log2ram](https://github.com/azlux/log2ram)
