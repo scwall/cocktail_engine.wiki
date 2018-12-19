@@ -58,6 +58,16 @@ pi@raspberrypi:~ $ sudo apt install nginx
 ```
 pi@raspberrypi:~ $ git clone https://github.com/scwall/cocktail_engine.git
 ```
+### Create virtualenv
+```
+pi@raspberrypi:~ $ cd cocktail_engine
+pi@raspberrypi:~/cocktail_engine $ virtualenv -p python3 venv
+```
+### Install requirements in virtualenv
+```
+pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
+(venv) pi@raspberrypi:~/cocktail_engine $ pip install -r requirements.txt
+```
 ## Configuration
 ### Openbox Configuration ([2](#source))
 ```
@@ -134,6 +144,10 @@ pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
 ```
 pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
 ```
+###
+
+
+
 
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
