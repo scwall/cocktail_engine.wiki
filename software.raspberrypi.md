@@ -72,7 +72,7 @@ xset -dpms
 # Start firefox
 firefox
 ```
-### .bash_profile Configuration 
+### .bash_profile Configuration ([2](#source))
 ```
 pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
@@ -85,8 +85,43 @@ add all modules in firefox to the folder firefox_addons
 ### nginx configuration
 #### Create file cocktailengine in 'sites-available'
 ```
+pi@raspberrypi:~ $ sudo touch /etc/nginx/sites-available/cocktailengine
+```
+#### Edit the file cocktailengine
+```
 pi@raspberrypi:~ $ sudo nano /etc/nginx/sites-available/cocktailengine
 ```
+#### and paste the code below
+```
+server {
+
+    listen 14050; server_name ~^.*$;
+    root /home/pi/cocktail_engine/;
+location /static {
+        alias /home/pi/cocktail_engine/static/;
+    }
+location /media/ {
+        alias /home/pi/cocktail_engine/media/;
+    }
+    location / {
+satisfy any;
+allow 192.168.0.1/24;
+allow 192.168.1.1/24;
+allow 127.0.0.1;
+deny  all;
+        auth_basic "Restricted Content";
+        auth_basic_user_file /etc/nginx/.htpasswd;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_redirect off;
+        proxy_pass http://127.0.0.1:8000;
+    }
+
+}
+```
+
+**_Change the address ip "192.168.0.1" and "192.168.1.1 to your configuration router and the port at your convenience_**
+
 #### Create symbolic link between 'site-available' and 'site-enabled'
 ```
 pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/nginx/sites-enabled/cocktailengine
