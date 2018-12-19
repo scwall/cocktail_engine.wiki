@@ -82,6 +82,15 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
 ### Firefox configuration 
 add all modules in firefox to the folder firefox_addons
+### nginx configuration
+#### Create file cocktailengine in 'sites-available'
+```
+pi@raspberrypi:~ $ sudo nano /etc/nginx/sites-available/cocktailengine
+```
+#### Create symbolic link between 'site-available' and 'site-enabled'
+```
+pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/nginx/sites-enabled/cocktailengine
+```
 
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
