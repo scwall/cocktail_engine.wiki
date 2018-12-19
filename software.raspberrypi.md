@@ -82,7 +82,7 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
 ### Firefox configuration 
 add all modules in firefox to the folder firefox_addons
-### nginx configuration ([3](#source))
+### nginx configuration ([3](#source))&([3](#source))
 #### Create file cocktailengine in 'sites-available'
 ```
 pi@raspberrypi:~ $ sudo touch /etc/nginx/sites-available/cocktailengine
@@ -126,8 +126,17 @@ deny  all;
 ```
 pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/nginx/sites-enabled/cocktailengine
 ```
+#### Add user in nginx for external connection ([4](#source))
+```
+pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
+```
+### Create pass for user ([4](#source))
+```
+pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
+```
 
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
 * [2. github : log2ram](https://github.com/azlux/log2ram)
 * [3. openclassrooms deploy an application with django](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
+* [4.How To Set Up Password Authentication with Nginx on Ubuntu 14.04 ](https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-nginx-on-ubuntu-14-04)
