@@ -82,7 +82,7 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 ```
 ### Firefox configuration 
 add all modules in firefox to the folder firefox_addons
-### nginx configuration [3](#source)
+### nginx configuration ([3](#source))
 #### Create file cocktailengine in 'sites-available'
 ```
 pi@raspberrypi:~ $ sudo touch /etc/nginx/sites-available/cocktailengine
