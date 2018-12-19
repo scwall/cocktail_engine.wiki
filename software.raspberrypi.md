@@ -91,9 +91,10 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor`
 ```
 ### Firefox configuration 
+Add all modules in firefox to the folder firefox_addons
+
 ![addons](https://imgur.com/iiNpLU1.jpg)
 
-add all modules in firefox to the folder firefox_addons
 ### nginx configuration ([3](#source))&([4](#source))
 #### Create file cocktailengine in 'sites-available'
 ```
