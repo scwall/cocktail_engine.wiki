@@ -5,7 +5,7 @@
   * Use [etcher](https://www.balena.io/etcher/) for install raspbian in sd card
 ### Configure raspbian
 #### Change options in raspi-config
-`$ sudo raspi-config`
+`pi@raspberrypi:~ $ sudo raspi-config`
 
 Select "Interfacing" options and enable:
 * I2C
@@ -13,21 +13,65 @@ Select "Interfacing" options and enable:
 
 Select "Update" for update OS 
 
-## Environment 
+## Installation
+## Save you sd card :smirk:
+Use [log2ram](https://github.com/azlux/log2ram)
+```
+pi@raspberrypi:~ $ curl -Lo log2ram.tar.gz https://github.com/azlux/log2ram/archive/master.tar.gz
+pi@raspberrypi:~ $ tar xf log2ram.tar.gz
+pi@raspberrypi:~ $ cd log2ram-master 
+pi@raspberrypi:~ $ chmod +x install.sh && sudo ./install.sh
+pi@raspberrypi:~ $ cd ..
+pi@raspberrypi:~ $ rm -r log2ram-master
+```
+### Modify line "Before=" and add nginx.service
+`
+pi@raspberrypi:~ $ nano /etc/systemd/system/log2ram.service
+`
+
+![piclog2ram](https://imgur.com/sCXKhd8.jpg)
 ### Install openbox
 ```
-$ sudo apt-get install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox
+pi@raspberrypi:~ $ sudo apt-get install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox
 ```
 ### Install firefox and chromium (chromium will used only for the tests) 
 ```
-$ sudo apt-get install firefox chromium-browser
+pi@raspberrypi:~ $ sudo apt-get install firefox chromium-browser
 ```
 ### Install supervisor
 ```
-$ sudo apt install supervisor
+pi@raspberrypi:~ $ sudo apt install supervisor
 ```
 ### Install python 3 
 ```
-$ sudo apt install python3.5
-
+pi@raspberrypi:~ $ sudo apt install python3.5
 ```
+### Install virtualenv
+```
+pi@raspberrypi:~ $ sudo apt install python3-virtualenv 
+```
+### Install nginx
+```
+pi@raspberrypi:~ $ sudo apt install nginx
+```
+## Configuration
+### Openbox Configuration[#source]
+```
+pi@raspberrypi:~ $ sudo nano /etc/xdg/openbox/autostart
+```
+#### and replace its content with the following:
+```
+# Disable any form of screen saver / screen blanking / power management
+xset s off
+xset s noblank
+xset -dpms
+# Start firefox
+firefox
+```
+### .bash_profile Configuration 
+```
+pi@raspberrypi:~ $ sudo nano /etc/xdg/openbox/autostart
+```
+[[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor
+# Source
+[1](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
