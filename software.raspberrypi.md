@@ -147,7 +147,8 @@ pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
 ```
 pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
 ```
-###
+### Supervisor configuration
+#### Add 
 
 
 
