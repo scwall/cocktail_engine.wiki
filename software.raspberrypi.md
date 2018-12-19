@@ -14,8 +14,8 @@ Select "Interfacing" options and enable:
 Select "Update" for update OS 
 
 ## Installation
-## Save you sd card :smirk:
-Use [log2ram](https://github.com/azlux/log2ram)
+## Save you sd card :smirk: use log2ram ([1](#source))
+
 ```
 pi@raspberrypi:~ $ curl -Lo log2ram.tar.gz https://github.com/azlux/log2ram/archive/master.tar.gz
 pi@raspberrypi:~ $ tar xf log2ram.tar.gz
@@ -30,7 +30,7 @@ pi@raspberrypi:~ $ nano /etc/systemd/system/log2ram.service
 `
 
 ![piclog2ram](https://imgur.com/sCXKhd8.jpg)
-### Install openbox
+### Install openbox ([2](#source))
 ```
 pi@raspberrypi:~ $ sudo apt-get install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox
 ```
@@ -55,7 +55,7 @@ pi@raspberrypi:~ $ sudo apt install python3-virtualenv
 pi@raspberrypi:~ $ sudo apt install nginx
 ```
 ## Configuration
-### Openbox Configuration[#source]
+### Openbox Configuration ([2](#source))
 ```
 pi@raspberrypi:~ $ sudo nano /etc/xdg/openbox/autostart
 ```
@@ -72,6 +72,10 @@ firefox
 ```
 pi@raspberrypi:~ $ sudo nano /etc/xdg/openbox/autostart
 ```
+#### add line 
+```
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor
+```
 # Source
-[1](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
+* [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
+* [2. github : log2ram](https://github.com/azlux/log2ram)
