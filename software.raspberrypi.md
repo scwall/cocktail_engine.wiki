@@ -206,6 +206,10 @@ pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
 ```
 (venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py migrate
 ```
+#### Apply initial data in the table solenoidValve
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py loaddata engine/solenoidvalve.json
+```
 ## Finish :bowtie:
 ### Reboot the raspberry pi 
 ```
