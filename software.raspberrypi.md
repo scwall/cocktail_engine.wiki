@@ -147,14 +147,51 @@ pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
 ```
 pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
 ```
-### Supervisor configuration
-#### Add 
+### Supervisor configuration ([5](#source))&([6](#source))
+#### Add cocktail-engine.conf
+```
+pi@raspberrypi:~ $ sudo touch cocktail-engine.conf
+```
+#### Edit cocktail-engine.conf and add codes below
+```
+pi@raspberrypi:~ $ sudo nano cocktail-engine.conf
+```
 
+```
+[program:cocktail-engine-celery]
+command=/home/pi/cocktail_engine/venv/bin/celery -A cocktail_engine worker --loglevel=INFO
+directory=/home/pi/cocktail_engine/
+user=pi
+numprocs=1
+stdout_logfile=/var/log/celery-cocktail-engine.log
+stderr_logfile=/var/log/celery-cocktail-engine.log
+autostart=true
+autorestart=true
+startsecs=10
 
+; Need to wait for currently executing tasks to finish at shutdown.
+; Increase this if you have very long running tasks.
+stopwaitsecs = 600
 
+stopasgroup=true
 
+; Set Celery priority higher than default (999)
+; so, if rabbitmq is supervised, it will start first.
+priority=1000
+
+[program:cocktail-engine-gunicorn]
+command = /home/pi/cocktail_engine/venv/bin/gunicorn cocktail_engine.wsgi:application
+user = pi
+directory = /home/pi/cocktail_engine
+autostart = true
+autorestart = true
+environment = ENV="PRODUCTION",SECRET_KEY="~CK$8u_\x0bo+S8O\x0b8[dCh*P@FF"
+```
+**_Change the secret key with the random key (https://www.miniwebtool.com/django-secret-key-generator/)_**
 # Source
 * [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
 * [2. github : log2ram](https://github.com/azlux/log2ram)
-* [3. openclassrooms deploy an application with django](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
-* [4.How To Set Up Password Authentication with Nginx on Ubuntu 14.04 ](https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-nginx-on-ubuntu-14-04)
+* [3. openclassrooms: deploy an application with django, use the server http nginx](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
+* [4. Digital ocean : How To Set Up Password Authentication with Nginx on Ubuntu 14.04 ](https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-nginx-on-ubuntu-14-04)
+* [5.Simple is better than complex : How to Use Celery and RabbitMQ with Django](https://simpleisbetterthancomplex.com/tutorial/2017/08/20/how-to-use-celery-with-django.html)
+* [6. openclassrooms : deploy an application with django, Configure Gunicorn and Supervisor](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688628-configurez-gunicorn-et-supervisor)
