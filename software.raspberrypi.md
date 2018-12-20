@@ -188,10 +188,34 @@ autorestart = true
 environment = ENV="PRODUCTION",SECRET_KEY="~CK$8u_\x0bo+S8O\x0b8[dCh*P@FF"
 ```
 **_Change the secret key with the random key (https://www.miniwebtool.com/django-secret-key-generator/)_**
+### Project configuration
+#### Active virtualenv in terminal
+```
+pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
+(venv) pi@raspberrypi:~/cocktail_engine $ pip install -r requirements.txt
+```
+#### Create database and apply migration
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py migrate
+```
+### Create migration from the engine
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py makemigrations engine
+```
+#### Create apply new migrations
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py migrate
+```
+## Finish :bowtie:
+### Reboot the raspberry pi 
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ sudo reboot
+```
+**If everything has been respected the project should be displayed on the touch screen**
 # Source
-* [1. die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
-* [2. github : log2ram](https://github.com/azlux/log2ram)
-* [3. openclassrooms: deploy an application with django, use the server http nginx](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
+* [1. Die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
+* [2. Github : log2ram](https://github.com/azlux/log2ram)
+* [3. Openclassrooms: deploy an application with django, use the server http nginx](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx)
 * [4. Digital ocean : How To Set Up Password Authentication with Nginx on Ubuntu 14.04 ](https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-nginx-on-ubuntu-14-04)
-* [5.Simple is better than complex : How to Use Celery and RabbitMQ with Django](https://simpleisbetterthancomplex.com/tutorial/2017/08/20/how-to-use-celery-with-django.html)
-* [6. openclassrooms : deploy an application with django, Configure Gunicorn and Supervisor](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688628-configurez-gunicorn-et-supervisor)
+* [5. Simple is better than complex : How to Use Celery and RabbitMQ with Django](https://simpleisbetterthancomplex.com/tutorial/2017/08/20/how-to-use-celery-with-django.html)
+* [6. Openclassrooms : deploy an application with django, Configure Gunicorn and Supervisor](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688628-configurez-gunicorn-et-supervisor)
