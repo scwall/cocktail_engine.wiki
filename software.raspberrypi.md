@@ -143,6 +143,7 @@ pi@raspberrypi:~ $ sudo ln -s /etc/nginx/sites-available/cocktailengine  /etc/ng
 ```
 pi@raspberrypi:~ $ sudo sh -c "echo -n 'youname:' >> /etc/nginx/.htpasswd"
 ```
+**_indicate your username in 'yourname'_**
 #### Create pass for user ([4](#source))
 ```
 pi@raspberrypi:~ $ sudo sh -c "openssl passwd -apr1 >> /etc/nginx/.htpasswd"
@@ -216,6 +217,14 @@ pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
 (venv) pi@raspberrypi:~/cocktail_engine $ sudo reboot
 ```
 **If everything has been respected the project should be displayed on the touch screen**
+
+## How to use the project
+### Main page
+![main page](https://imgur.com/gO6opcu.jpg)
+### Bottle admin page
+![bottle admin page](https://imgur.com/2wSOePL.jpg)
+### Cocktail admin page
+![cocktail admin page](https://imgur.com/N0zGoky.jpg)
 # Source
 * [1. Die-antwort: kiosk mode](https://die-antwort.eu/techblog/2017-12-setup-raspberry-pi-for-kiosk-mode/)
 * [2. Github : log2ram](https://github.com/azlux/log2ram)
