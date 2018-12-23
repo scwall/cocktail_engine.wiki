@@ -46,6 +46,10 @@ pi@raspberrypi:~ $ sudo apt install supervisor
 ```
 pi@raspberrypi:~ $ sudo apt install python3.5
 ```
+### Install rabbitmq
+```
+pi@raspberrypi:~ $ sudo apt install rabbitmq-server
+```
 ### Install virtualenv
 ```
 pi@raspberrypi:~ $ sudo apt install python3-virtualenv 
