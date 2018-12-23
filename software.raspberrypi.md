@@ -62,15 +62,11 @@ pi@raspberrypi:~ $ sudo apt install nginx
 ```
 pi@raspberrypi:~ $ git clone https://github.com/scwall/cocktail_engine.git
 ```
-### Create virtualenv
+### Create pipenv
 ```
 pi@raspberrypi:~ $ cd cocktail_engine
-pi@raspberrypi:~/cocktail_engine $ virtualenv -p python3 venv
-```
-### Install requirements in virtualenv
-```
-pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
-(venv) pi@raspberrypi:~/cocktail_engine $ pip install -r requirements.txt
+pi@raspberrypi:~/cocktail_engine $ pipenv install --ignore-pipfile
+(cocktail_engine) pi@raspberrypi:~/cocktail_engine $ exit
 ```
 ## Configuration
 ### Openbox Configuration ([2](#source))
@@ -161,7 +157,13 @@ pi@raspberrypi:~ $ sudo touch cocktail-engine.conf
 ```
 pi@raspberrypi:~ $ sudo nano cocktail-engine.conf
 ```
-
+**__Change "/home/pi/cocktail_engine/venv/bin/celery" and "/home/pi/cocktail_engine/__",for show  where is located venv, use**
+```
+pi@raspberrypi:~ $ cd cocktail_engine
+pi@raspberrypi:~/cocktail_engine $ pipenv shell
+(cocktail_engine) pi@raspberrypi:~/cocktail_engine $ pipenv --venv
+(cocktail_engine) pi@raspberrypi:~/cocktail_engine $ exit
+```
 ```
 [program:cocktail-engine-celery]
 command=/home/pi/cocktail_engine/venv/bin/celery -A cocktail_engine worker --loglevel=INFO
@@ -194,10 +196,9 @@ environment = ENV="PRODUCTION",SECRET_KEY="~CK$8u_\x0bo+S8O\x0b8[dCh*P@FF"
 ```
 **_Change the secret key with the random key (https://www.miniwebtool.com/django-secret-key-generator/)_**
 ### Project configuration
-#### Active virtualenv in terminal
+#### Active pipenv in terminal
 ```
-pi@raspberrypi:~/cocktail_engine $ source venv/bin/activate
-(venv) pi@raspberrypi:~/cocktail_engine $ pip install -r requirements.txt
+pi@raspberrypi:~/cocktail_engine $ pipenv shell
 ```
 #### Create database and apply migration
 ```
