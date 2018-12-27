@@ -1,4 +1,4 @@
-# Welcome to the cocktail_engine wiki!
+# Welcome to the cocktail engine wiki!
 
 ![cocktail](https://imgur.com/UGlufpn.jpg)
 
