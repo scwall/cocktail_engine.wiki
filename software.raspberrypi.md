@@ -217,6 +217,10 @@ pi@raspberrypi:~/cocktail_engine $ pipenv shell
 (venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py loaddata engine/solenoidvalve.json
 ```
 :warning: **__The solenoid valves and the steps are configured by default. For change the number attributed at relay, it will be necessary to modify "first_pin" and "second_pin" in the database,the steps can be readjusted during the creation of bottles. In the future, I will think about putting a menu to configure the pins__** :warning:
+#### Collect static files and answer yes to the question
+```
+(venv) pi@raspberrypi:~/cocktail_engine $ ./manage.py collectstatic
+```
 ## Finish :bowtie:
 ### Reboot the raspberry pi 
 ```
