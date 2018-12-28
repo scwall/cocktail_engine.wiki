@@ -91,7 +91,7 @@ pi@raspberrypi:~ $ sudo nano .bash_profile
 [[ -z $DISPLAY && $XDG_VTNR -eq 1 ]] && startx -- -nocursor`
 ```
 ### Firefox configuration 
-Add all modules in firefox to the folder firefox_addons
+Add all modules in firefox to the folder firefox_addons, modify kiosk mod and add main page http://127.0.0.1:14050
 
 ![addons](https://imgur.com/iiNpLU1.jpg)
 
